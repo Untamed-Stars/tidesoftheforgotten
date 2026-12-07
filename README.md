@@ -2,11 +2,11 @@
 
 ## Master Story & World Lore
 
-**Genre:** Open-world action-adventure
-**Setting:** Pandora's Eastern Sea
-**Timeline:** Alternate Avatar timeline
-**Primary environments:** Tropical reefs, islands, underwater ecosystems and deep ocean
-**Central themes:** Identity, family, loss, belonging, memory and resistance
+**Genre:** Open-world action-adventure  
+**Setting:** Pandora's Eastern Sea  
+**Timeline:** Alternate Avatar timeline  
+**Primary environments:** Tropical reefs, islands, underwater ecosystems and deep ocean  
+**Central themes:** Identity, family, loss, belonging, memory and resistance  
 
 ---
 
