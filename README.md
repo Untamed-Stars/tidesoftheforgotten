@@ -46,7 +46,7 @@ All major new characters, including the playable cast and resistance characters,
 
 | Time                         | Event                                                                                                                        |
 | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
-| 10 years before the game     | Jake Sully and the major canon protagonists die and become remembered as martyrs.                                            |
+| 10 years before the game     | Jake Sully and the major canon protagonists are killed and become remembered as martyrs.                                            |
 | Following years              | The previous resistance loses much of its strength. The RDA continues expanding.                                             |
 | Approximately 4 years before | A new, predominantly human resistance movement begins forming.                                                               |
 | Approximately 3 years before | The Awa'atlu survivors establish an alliance with the new resistance.                                                        |
