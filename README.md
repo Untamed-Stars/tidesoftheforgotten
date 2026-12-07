@@ -50,7 +50,7 @@ All major new characters, including the playable cast and resistance characters,
 | Following years              | The previous resistance loses much of its strength. The RDA continues expanding.                                             |
 | Approximately 4 years before | A new, predominantly human resistance movement begins forming.                                                               |
 | Approximately 3 years before | The Awa'atlu survivors establish an alliance with the new resistance.                                                        |
-| Before the game              | The protagonist and their older sister are raised inside the TAP facility at Three Brothers Rock.                            |
+| Before the game              | The protagonist, their older sister, and three other Metkayina children are raised inside the TAP facility at Three Brothers Rock.                            |
 | Game opening                 | An incident at the facility leads to a lockdown and an escape attempt. The protagonist's sister is killed during the escape. |
 
 ---
